@@ -1,18 +1,18 @@
 {
-  "version": "0.1.4",
-  "notes": "New: MCP server setup guide and per-action tool selection in Settings -> Security.",
-  "pub_date": "2026-12-04T14:48:02.266Z",
+  "version": "0.1.5",
+  "notes": "New: edit contacts. Faster long lists, and Supabase sync now downloads only what changed.",
+  "pub_date": "2026-12-27T01:25:03.343Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ1hUa1dIWG9Qd0gvZW5vQXhmaVoxSStQdEZYQ3F4dVJtMEJTcG5memFjL1F0L1NlcUhqQ0dSYzJFYlJLRHRRZ3FYdHVJeGVzdlJDZXN1MXBPeW5iQmh5T2hKVmVHSWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk1NDc1CWZpbGU6Q1JNLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNApFRTVZSExsa2ZxNDJqZVdHM1lCQmcxbFBDYzJzd0NWTG5rNzhuK3V1WUV3aGZrOUwrQ05oeG5ENC96YndQcmRESG4wOFNVWmdTMVFWU3hIeUR4TVJDUT09Cg==",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ1hUa1dIWG9Qd0U0VlBpQ3o1ZU4rbytuZElla013S1FZaEpZTnlsZmpPYm1LYWMvWFJ1TlhOQnNLYVY3Nk5LU0hsZHFjMzFGNTdNQmp0akNmYytkQ1NieGp5WFZiQmdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzMwMDc2CWZpbGU6Q1JNLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNQpLSldnR1V1UGNYQnJYNDNJYVlienBlQWY3UmMvS3NYdHZ5Rno4N1lhVU90cTA2eXhoNmlVVUUxMDFNbGpVajRNVGovMlErd0VDaVBpZ1FNeVZwYm9Bdz09Cg==",
       "url": "https://raw.githubusercontent.com/christopherstaats/CRM_Releases/main/updates/crm/aarch64-apple-darwin/CRM.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ1hUa1dIWG9Qd09lZGNVUklZNUVHZ3NuQXppZ0ZjcG80c1RyMlQ0MEZodDRUOHlkVDBUZXdjV2dpbE5HVWhydEppQkJybkNKSk1wd2NtM1RPN0VoRkovYjZSejN4K1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk1NjcyCWZpbGU6Q1JNLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNApYUGZtdGh6dkx3U1dXZy91c1h1MlMrM0xySDU2cTNuL1RRM0xtOTNHaFFreHZ3YXg4cUgrZGZGNSsvSUhpaG1yWld6VHpBY0dyRVl6N3lxWlB5c2ZCUT09Cg==",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ1hUa1dIWG9Qd0dWQWhsNk41Y2JMVlBEd0JzN2RCVnVoUW5iZEszSWgwSDRQLzdoeFM4VU45UW8xcFJ1SGVmOG1MeXJudnF5ZE9RSHZLUlNqa0pqSzZvTm5Lemdpb3c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzMwMzM1CWZpbGU6Q1JNLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuNQpseVpmc1R4aFFhVGkwSXorMUF2RURSdEp3cG9MRmdQZ0IwY25TMmlCM05yT3c1OTFxMGo2a3FUcDZSM3ljS2w0cU55RHpnajVzUWV6VTYxbGNkQzJBdz09Cg==",
       "url": "https://raw.githubusercontent.com/christopherstaats/CRM_Releases/main/updates/crm/x86_64-apple-darwin/CRM.app.tar.gz"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ1hUa1dIWG9Qd0dlT1ZYYW51bWVoK1N5NStTSHZOMExQdEU2U2FIci9rTXkyWUtRWi9OTUoyWVF5aGZqUkVORGFMVE1HVkdGT3JzMVY4bzRXci94aUZ0ZUszOTJIOHc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mzk2MDgxCWZpbGU6Q1JNXzAuMS40X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNApIN1Y1eDVqaTllekF5dlJBakkxOUpVS1lnd2ErYURWOGZFZ1J2dWJGbU5WWUg1VGJZNW9xdW55a08zcjh4Qm00c2llZnE2RWlBSWpsRDVldE1oTEFCdz09Cg==",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTZ1hUa1dIWG9Qd0h3Y0FqUThsMCtjd0UyZ0JlUFp4NUkyek5hZXVzMTE5dDhFcEpyTTI1Z3B3aktLamlkU3A3Ym5Va0JrYURyMTBIbWppQk5jWWI3eVVhdm1kZGdLTkFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzMyOTY3CWZpbGU6Q1JNXzAuMS41X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNQpyRXRjQ1RkamlEd0pra3Ird1NhZXhlY3hVTEJFK3NYUXpzcnk3S1d6WmE2QmtJMjRJMzI5WmRqalI1ZzhkbnFkd01iSTVoK05WaDA2eUJJejlaQmNEZz09Cg==",
       "url": "https://raw.githubusercontent.com/christopherstaats/CRM_Releases/main/updates/crm/x86_64-pc-windows-msvc/CRM_x64-setup.exe"
     }
   }
